@@ -1,5 +1,7 @@
 # @blazingly/declare
 
+[![Tests](https://github.com/arrno/declare/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/arrno/declare/actions/workflows/tests.yml)
+
 CLI tool to declare your project blazingly fast and add the official badge to your README.
 
 ## Installation
